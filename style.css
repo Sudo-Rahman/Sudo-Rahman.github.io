@@ -1,0 +1,14 @@
+:root { color-scheme: dark; }
+body { margin: 0; background: #05080c; color: #d7e0ea; font: 17px/1.6 system-ui, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+h1, h2 { color: #fff; line-height: 1.25; text-wrap: balance; }
+h1 { font-size: 1.9rem; margin: 1.5rem 0 .25rem; }
+h2 { font-size: 1.2rem; margin: 2.25rem 0 .5rem; }
+a { color: #6fc6ff; overflow-wrap: anywhere; }
+li { margin: .35rem 0; }
+article + article { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid #26313d; }
+.date { color: #93a3b3; margin: 0; }
+.icone { border-radius: 22%; display: block; }
+.applis { list-style: none; padding: 0; margin: 2rem 0; }
+.applis a { display: flex; align-items: center; gap: 1rem; padding: .75rem 0; }
